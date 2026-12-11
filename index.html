@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BMH231 Web Programlama dersi kavramlarını tanımları ve günlük örnekleriyle sunan kavram sözlüğü.">
+  <link rel="icon" href="data:,">
+  <title>BMH231 Kavram Sözlüğü – Burak Akdemir</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-bilgi">
+    <div class="kapsayici">
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <p class="aciklama">Web Programlama dersi boyunca işlenen temel kavramları kendi cümlelerimle ve örneklerle özetleyen çalışma sözlüğü.</p>
+      <p class="ogrenci">Burak Akdemir</p>
+    </div>
+  </header>
+
+  <div class="kapsayici">
+    <div class="arac-cubugu" role="search" aria-label="Kavram arama ve hafta filtreleme">
+      <div class="arama-alani">
+        <label for="kavram-ara">Kavram ara:</label>
+        <input type="search" id="kavram-ara" name="arama" placeholder="Terim veya tanım yazın...">
+      </div>
+
+      <div class="hafta-dugmeleri" role="group" aria-label="Haftaya göre süzme">
+        <button type="button" class="hafta-btn aktif" aria-pressed="true">Tümü</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 3</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 4</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 5</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 6</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 7</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 9</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 10</button>
+        <button type="button" class="hafta-btn" aria-pressed="false">Hafta 11</button>
+      </div>
+    </div>
+
+    <main class="kart-listesi">
+      <article class="kart">
+        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p class="tanim">İnsanların kolayca hatırladığı alan adlarını, bilgisayarların ağ üzerinde iletişim kurmak için kullandığı sayısal IP adreslerine çeviren sistemdir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Telefon rehberinden bir kişinin adına dokununca arka planda telefon numarasının aranması gibi, tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Git <span class="ingilizce">Distributed Version Control System</span></h2>
+        <p class="etiket">Hafta 4</p>
+        <p class="tanim">Kod dosyalarında yapılan değişiklikleri zaman içinde kaydeden, eski sürümlere dönmeyi ve ekip hâlinde çakışmadan çalışmayı sağlayan sürüm kontrol sistemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Ödev raporunu 'rapor_son', 'rapor_son2' diye kopyalamak yerine her değişikliği tarih ve açıklamayla tek bir geçmişte saklamaya benzer.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
+        <p class="etiket">Hafta 5</p>
+        <p class="tanim">Öğeleri tek bir eksen boyunca (yatay veya dikey) hizalamak, aralarındaki boşluğu dağıtmak ve yer kalmadığında alt satıra geçirmek için kullanılan CSS düzen modelidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Arama kutusu ile hafta düğmelerini yan yana dizip ekran daralınca flex-wrap ile alt satıra düşürmek Flexbox ile yapılır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
+        <p class="etiket">Hafta 6</p>
+        <p class="tanim">Tarayıcının HTML belgesini okuduktan sonra bellekte oluşturduğu ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfadaki metinlere ve etiketlere erişip değişiklik yapabilir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Sayfa yüklendikten sonra Elements sekmesinde görülen canlı yapı DOM'dur; JavaScript ile yeni bir kart eklendiğinde bu ağaç güncellenir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+        <p class="etiket">Hafta 7</p>
+        <p class="tanim">Verileri anahtar-değer çiftleri ve diziler hâlinde saklamak için kullanılan, hem insanların okuyabildiği hem de yazılımların kolayca işlediği hafif veri formatıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Kavram sözlüğündeki her terimi id, terim, hafta, tanim ve ornek alanlarıyla kavramlar.json dosyasında tutmak JSON kullanımına örnektir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Bileşen <span class="ingilizce">Component</span></h2>
+        <p class="etiket">Hafta 9</p>
+        <p class="tanim">Modern frontend framework'lerinde kullanıcı arayüzünü oluşturan, kendi yapısı, stili ve davranışı olan yeniden kullanılabilir parçalardır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Sözlükteki bir kavram kartını tek bir şablon olarak tanımlayıp her terim için farklı verilerle tekrar kullanmak bileşen mantığıdır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Sunucu Taraflı Oluşturma <span class="ingilizce">Server-Side Rendering (SSR)</span></h2>
+        <p class="etiket">Hafta 10</p>
+        <p class="tanim">Her istek geldiğinde sayfa HTML'inin sunucu tarafında o an hazırlanıp tarayıcıya dolu biçimde gönderildiği render stratejisidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Haber veya üniversite duyuru sayfalarında Ctrl+U ile bakıldığında duyuru başlıklarının doğrudan ilk gelen HTML içinde yer alması SSR yaklaşımına örnektir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>API Uç Noktası <span class="ingilizce">API Endpoint</span></h2>
+        <p class="etiket">Hafta 11</p>
+        <p class="tanim">Backend sunucusunun dış dünyadan gelen belirli bir isteği karşıladığı ve yanıt döndürdüğü tanımlı URL adresidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir sözlük uygulamasında /api/kavramlar adresine atılan istek tüm terimleri, /api/kavramlar/1 adresi ise yalnızca ilk terimi döndürür.</p>
+      </article>
+    </main>
+  </div>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>BMH231 Web Programlama • Öğrenci No: 16008124066 • 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
