@@ -1,0 +1,234 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnsanların kolayca hatırladığı alan adlarını, bilgisayarların ağ üzerinde iletişim kurmak için kullandığı sayısal IP adreslerine çeviren sistemdir.",
+    "ornek": "Telefon rehberinden bir kişinin adına dokununca arka planda telefon numarasının aranması gibi, tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun bir HTTP isteğine verdiği yanıtın sonucunu özetleyen üç basamaklı sayısal koddur. İsteğin başarılı olup olmadığını veya bir hata oluştuğunu bildirir.",
+    "ornek": "Sayfa sorunsuz açıldığında sunucu 200 OK, adres bulunamadığında 404 Not Found durum kodunu döndürür."
+  },
+  {
+    "id": 3,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı (istemci) ile web sunucusu arasında HTML belgeleri, görseller ve verilerin nasıl istenip gönderileceğini belirleyen iletişim protokolüdür.",
+    "ornek": "Bir restoranda müşterinin sipariş vermesi ve garsonun yemeği getirmesi gibi, tarayıcı GET isteği atar ve sunucu sayfayı yanıt olarak gönderir."
+  },
+  {
+    "id": 4,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "İnternet üzerindeki bir web sayfasının, dosyanın veya API kaynağının tam adresini belirten standart metindir.",
+    "ornek": "https://developer.mozilla.org/en-US/docs/Glossary adresi protokolü, alan adını ve gidilecek sayfanın yolunu birlikte gösterir."
+  },
+  {
+    "id": 5,
+    "terim": "Git",
+    "ingilizce": "Distributed Version Control System",
+    "hafta": 4,
+    "tanim": "Kod dosyalarında yapılan değişiklikleri zaman içinde kaydeden, eski sürümlere dönmeyi ve ekip hâlinde çakışmadan çalışmayı sağlayan sürüm kontrol sistemidir.",
+    "ornek": "Ödev raporunu 'rapor_son', 'rapor_son2' diye kopyalamak yerine her değişikliği tarih ve açıklamayla tek bir geçmişte saklamaya benzer."
+  },
+  {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin tüm dosyalarını, klasör yapısını ve Git ile kaydedilmiş değişiklik geçmişini bir arada tutan çalışma alanıdır.",
+    "ornek": "GitHub üzerinde açılan bmh231-sozluk klasörü, projenin tüm kodlarını ve commit geçmişini barındıran uzak bir depodur."
+  },
+  {
+    "id": 7,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapılan belirli bir grup değişikliğin açıklayıcı bir mesajla birlikte Git geçmişine kalıcı olarak kaydedilmesi işlemidir.",
+    "ornek": "Oyunda belirli bir bölüme gelince 'Kart yapısı eklendi' notuyla kayıt noktası oluşturmak gibidir; istenirse o noktaya geri dönülebilir."
+  },
+  {
+    "id": 8,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub deposundaki HTML, CSS ve JavaScript dosyalarını doğrudan ücretsiz bir web adresinden herkese açık olarak yayınlamayı sağlayan barındırma hizmetidir.",
+    "ornek": "Ayarlar bölümünden main dalı seçildiğinde bmh231-sozluk deposu ekstra sunucu kiralamadan bir web sitesi olarak açılır."
+  },
+  {
+    "id": 9,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa bölümlerini sadece görünüm için div ile sarmalamak yerine içeriğin anlamını anlatan header, nav, main, article ve footer gibi etiketlerle kurma yaklaşımıdır.",
+    "ornek": "Her kartı div yerine article içine almak hem ekran okuyucuların hem de arama motorlarının içeriği doğru anlamasını sağlar."
+  },
+  {
+    "id": 10,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir eksen boyunca (yatay veya dikey) hizalamak, aralarındaki boşluğu dağıtmak ve yer kalmadığında alt satıra geçirmek için kullanılan CSS düzen modelidir.",
+    "ornek": "Arama kutusu ile hafta düğmelerini yan yana dizip ekran daralınca flex-wrap ile alt satıra düşürmek Flexbox ile yapılır."
+  },
+  {
+    "id": 11,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfayı veya bir bölümü satırlar ve sütunlardan oluşan iki boyutlu bir ızgara yapısına bölerek elemanları düzenli şekilde yerleştiren CSS sistemidir.",
+    "ornek": "Kavram kartlarının masaüstünde üç sütun, tablette iki sütun ve telefonda tek sütun olarak sıralanması Grid ile sağlanır."
+  },
+  {
+    "id": 12,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Bir web sayfasının masaüstü, tablet ve cep telefonu gibi farklı ekran boyutlarına yatay kaydırma gerektirmeden uyum sağlamasını amaçlayan tasarım anlayışıdır.",
+    "ornek": "375 piksel genişliğindeki telefon ekranında butonların taşmaması ve yazıların rahat okunması duyarlı tasarımın sonucudur."
+  },
+  {
+    "id": 13,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini okuduktan sonra bellekte oluşturduğu ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfadaki metinlere ve etiketlere erişip değişiklik yapabilir.",
+    "ornek": "Sayfa yüklendikten sonra Elements sekmesinde görülen canlı yapı DOM'dur; JavaScript ile yeni bir kart eklendiğinde bu ağaç güncellenir."
+  },
+  {
+    "id": 14,
+    "terim": "Olay Dinleyicisi",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının bir düğmeye tıklaması, arama kutusuna yazı yazması veya sayfayı kaydırması gibi olayları bekleyip gerçekleştiğinde ilgili fonksiyonu çalıştıran mekanizmadır.",
+    "ornek": "Bir hafta düğmesine tıklandığında sadece o haftaya ait kavramların ekranda kalması click olay dinleyicisi ile tetiklenir."
+  },
+  {
+    "id": 15,
+    "terim": "Seçici",
+    "ingilizce": "DOM Selector",
+    "hafta": 6,
+    "tanim": "CSS kuralları yazarken veya JavaScript ile HTML elemanlarına ulaşırken hedef etiketi, sınıfı ya da kimliği (id) bulmak için kullanılan ifadedir.",
+    "ornek": "JavaScript'te document.querySelector('.kart') yazarak sayfadaki ilk kart elemanını seçebiliriz."
+  },
+  {
+    "id": 16,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri ve diziler hâlinde saklamak için kullanılan, hem insanların okuyabildiği hem de yazılımların kolayca işlediği hafif veri formatıdır.",
+    "ornek": "Kavram sözlüğündeki her terimi id, terim, hafta, tanim ve ornek alanlarıyla kavramlar.json dosyasında tutmak JSON kullanımına örnektir."
+  },
+  {
+    "id": 17,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıda çalışan JavaScript kodunun sayfayı yenilemeden sunucudan veya bir JSON dosyasından ağ isteği ile veri çekmesini sağlayan yerleşik arayüzdür.",
+    "ornek": "Final projesinde fetch('kavramlar.json') çağrısıyla kavram listesi çekilip HTML kartlarına dönüştürülecektir."
+  },
+  {
+    "id": 18,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Ağdan veri bekleme gibi zaman alan işlemler sürerken sayfanın donmasını önlemek için diğer işlemlerin çalışmaya devam etmesine izin veren programlama yaklaşımıdır.",
+    "ornek": "Kahve siparişi verdikten sonra sıranın başında beklemek yerine masaya oturup çağrılınca kahveyi almak asenkron çalışmaya benzer."
+  },
+  {
+    "id": 19,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 7,
+    "tanim": "HTTP yöntemlerini (GET, POST, PUT, DELETE) ve standart URL adreslerini kullanarak uygulamalar arasında veri alışverişi sağlayan web servisi mimarisidir.",
+    "ornek": "Tarayıcının bir haber sitesinden yeni duyuruları JSON olarak istemesi için GET isteği gönderdiği adres bir REST API örneğidir."
+  },
+  {
+    "id": 20,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Modern frontend framework'lerinde kullanıcı arayüzünü oluşturan, kendi yapısı, stili ve davranışı olan yeniden kullanılabilir parçalardır.",
+    "ornek": "Sözlükteki bir kavram kartını tek bir şablon olarak tanımlayıp her terim için farklı verilerle tekrar kullanmak bileşen mantığıdır."
+  },
+  {
+    "id": 21,
+    "terim": "Sanal DOM",
+    "ingilizce": "Virtual DOM",
+    "hafta": 9,
+    "tanim": "React gibi kütüphanelerin gerçek tarayıcı DOM'u yerine bellekte tuttuğu hafif kopyadır. Değişiklikler önce burada hesaplanır, ardından gerçek sayfada yalnızca değişen kısımlar güncellenir.",
+    "ornek": "Bir odadaki tek tabloyu değiştirmek için bütün duvarı yıkıp yeniden örmek yerine sadece o tablonun yerini güncellemeye benzer."
+  },
+  {
+    "id": 22,
+    "terim": "Durum Yönetimi",
+    "ingilizce": "State Management",
+    "hafta": 9,
+    "tanim": "Kullanıcı etkileşimleriyle değişen verilerin (seçili filtre, arama metni, sepet içeriği gibi) uygulama boyunca düzenli biçimde saklanması ve güncellenmesidir.",
+    "ornek": "Kullanıcı 'Hafta 5' düğmesine bastığında aktif haftanın 5 olarak tutulması ve arayüzün buna göre güncellenmesi durum yönetimidir."
+  },
+  {
+    "id": 23,
+    "terim": "İstemci Taraflı Oluşturma",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 10,
+    "tanim": "Sunucunun başta neredeyse boş bir HTML gönderdiği, sayfa içeriğinin ise kullanıcının tarayıcısında JavaScript çalıştırılarak oluşturulduğu render yöntemidir.",
+    "ornek": "Sayfa kaynağına (Ctrl+U) bakıldığında yalnızca boş bir root div görünmesi, ancak ekranda tüm kartların sonradan belirmesi CSR işaretidir."
+  },
+  {
+    "id": 24,
+    "terim": "Sunucu Taraflı Oluşturma",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Her istek geldiğinde sayfa HTML'inin sunucu tarafında o an hazırlanıp tarayıcıya dolu biçimde gönderildiği render stratejisidir.",
+    "ornek": "Haber veya üniversite duyuru sayfalarında Ctrl+U ile bakıldığında duyuru başlıklarının doğrudan ilk gelen HTML içinde yer alması SSR yaklaşımına örnektir."
+  },
+  {
+    "id": 25,
+    "terim": "Statik Site Üretimi",
+    "ingilizce": "Static Site Generation (SSG)",
+    "hafta": 10,
+    "tanim": "HTML sayfalarının kullanıcı istek atmadan önce, proje yayınlanırken önceden üretilip hazır dosya olarak sunulduğu yöntemdir.",
+    "ornek": "Doğrudan HTML ve CSS dosyaları yazıp GitHub Pages üzerinden herkese aynı hazır sayfayı sunmak statik yayın mantığıyla çalışır."
+  },
+  {
+    "id": 26,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi arayüz kütüphanelerinin üzerine sayfa yönlendirme, SSR/SSG desteği ve optimizasyon özelliklerini ekleyerek tam uygulama çatısı sunan araçlardır.",
+    "ornek": "Next.js (React tabanlı) ve Nuxt (Vue tabanlı), geliştiricinin tek tek yapılandırmak zorunda kalacağı render ve routing işlerini hazır sunar."
+  },
+  {
+    "id": 27,
+    "terim": "Backend",
+    "ingilizce": "Backend (Server-Side)",
+    "hafta": 11,
+    "tanim": "Kullanıcının tarayıcıda doğrudan görmediği; veritabanı işlemleri, iş kuralları ve güvenlik kontrollerinin yürütüldüğü sunucu tarafı katmanıdır.",
+    "ornek": "Bir e-ticaret sitesinde sepete ekle butonunun tasarımı frontend iken, stok kontrolü yapıp siparişi veritabanına kaydetmek backend görevidir."
+  },
+  {
+    "id": 28,
+    "terim": "API Uç Noktası",
+    "ingilizce": "API Endpoint",
+    "hafta": 11,
+    "tanim": "Backend sunucusunun dış dünyadan gelen belirli bir isteği karşıladığı ve yanıt döndürdüğü tanımlı URL adresidir.",
+    "ornek": "Bir sözlük uygulamasında /api/kavramlar adresine atılan istek tüm terimleri, /api/kavramlar/1 adresi ise yalnızca ilk terimi döndürür."
+  },
+  {
+    "id": 29,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarındaki satırları programlama dilindeki nesnelere eşleyerek doğrudan uzun SQL sorguları yazmadan veritabanı işlemi yapmayı sağlayan tekniktir.",
+    "ornek": "Kavramlar tablosuna yeni bir satır eklerken ham INSERT INTO cümlesi yerine kod içinde nesne oluşturup kaydetme metodu çağırmak ORM kullanımıdır."
+  }
+]
