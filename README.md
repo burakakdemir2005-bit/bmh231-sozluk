@@ -5,9 +5,10 @@
 
 BMH231 Web Programlama dersi boyunca işlenen temel kavramları kendi cümlelerimle tanımlayan ve günlük örneklerle açıklayan kavram sözlüğü projesi.
 
-## Canlı Site
+## Canlı Site ve Depo
 
-- GitHub Pages: `https://<kullaniciadi>.github.io/bmh231-sozluk/` *(GitHub kullanıcı adı bağlandıktan sonra güncellenecektir.)*
+- **Depo:** https://github.com/burakakdemir2005-bit/bmh231-sozluk
+- **GitHub Pages (Canlı Site):** https://burakakdemir2005-bit.github.io/bmh231-sozluk/
 
 ## Depo Yapısı
 
