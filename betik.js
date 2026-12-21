@@ -9,6 +9,9 @@ const sonucBilgisi = document.getElementById("sonuc-bilgisi");
 const durumIletisi = document.getElementById("durum-iletisi");
 const aramaKutusu = document.getElementById("arama-kutusu");
 const haftaDugmeleri = document.querySelectorAll(".hafta-dugmesi");
+const temaDugmesi = document.getElementById("tema-dugmesi");
+
+const TEMA_ANAHTARI = "bmh231_tema";
 
 function durumGoster(metin, hataMi = false) {
   durumIletisi.textContent = metin;
@@ -101,6 +104,35 @@ function listeyiGuncelle() {
   kartlariCiz(suzulen);
 }
 
+function temaDugmesiniGuncelle() {
+  const koyuAktif = document.body.classList.contains("koyu-tema");
+  temaDugmesi.textContent = koyuAktif ? "☀️ Açık Tema" : "🌙 Koyu Tema";
+  temaDugmesi.setAttribute("aria-pressed", String(koyuAktif));
+}
+
+function kayitliTemayiYukle() {
+  try {
+    const kayitli = localStorage.getItem(TEMA_ANAHTARI);
+    if (kayitli === "koyu") {
+      document.body.classList.add("koyu-tema");
+    }
+  } catch (hata) {
+    // localStorage erişimi kısıtlı ortamlarda varsayılan açık tema korunur.
+  }
+  temaDugmesiniGuncelle();
+}
+
+temaDugmesi.addEventListener("click", () => {
+  const koyuAktif = document.body.classList.toggle("koyu-tema");
+  temaDugmesiniGuncelle();
+
+  try {
+    localStorage.setItem(TEMA_ANAHTARI, koyuAktif ? "koyu" : "acik");
+  } catch (hata) {
+    // Depolama yazılamazsa yalnızca mevcut oturumda tema değişimi sürer.
+  }
+});
+
 aramaKutusu.addEventListener("input", (olay) => {
   aramaMetni = olay.target.value;
   listeyiGuncelle();
@@ -148,4 +180,5 @@ async function kavramlariYukle() {
   }
 }
 
+kayitliTemayiYukle();
 kavramlariYukle();

@@ -9,8 +9,35 @@
   --vurgu-koyu: #143966;
   --vurgu-acik: #e6effa;
   --rozet-yazi: #164075;
+  --ust-baslangic: #13315c;
+  --ust-bitis: #1d4e89;
+  --ust-kenar: #2b6cb0;
+  --hata-arka: #fef2f2;
+  --hata-kenar: #f5b5b5;
+  --hata-yazi: #991b1b;
   --golge: 0 2px 8px rgba(15, 32, 58, 0.06);
   --golge-hover: 0 8px 20px rgba(15, 32, 58, 0.11);
+}
+
+body.koyu-tema {
+  --arka-plan: #0f172a;
+  --yuzey: #1e293b;
+  --yuzey-ikincil: #162033;
+  --yazi-ana: #f1f5f9;
+  --yazi-ikincil: #94a3b8;
+  --kenarlik: #334155;
+  --vurgu: #38bdf8;
+  --vurgu-koyu: #0ea5e9;
+  --vurgu-acik: rgba(56, 189, 248, 0.15);
+  --rozet-yazi: #7dd3fc;
+  --ust-baslangic: #0b1220;
+  --ust-bitis: #172554;
+  --ust-kenar: #38bdf8;
+  --hata-arka: #3f1519;
+  --hata-kenar: #991b1b;
+  --hata-yazi: #fecaca;
+  --golge: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --golge-hover: 0 10px 24px rgba(0, 0, 0, 0.48);
 }
 
 * {
@@ -27,6 +54,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .kapsayici {
@@ -44,16 +72,16 @@ body {
 }
 
 .ust-bilgi {
-  background: linear-gradient(135deg, #13315c 0%, #1d4e89 100%);
+  background: linear-gradient(135deg, var(--ust-baslangic) 0%, var(--ust-bitis) 100%);
   color: #ffffff;
   padding: 2rem 0 1.75rem;
-  border-bottom: 3px solid #2b6cb0;
+  border-bottom: 3px solid var(--ust-kenar);
 }
 
 .ust-bilgi-ic {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
 }
@@ -79,10 +107,33 @@ body {
   font-size: 0.98rem;
 }
 
+.tema-dugmesi {
+  padding: 0.55rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, transform 0.12s ease;
+}
+
+.tema-dugmesi:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+}
+
+.tema-dugmesi:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
 .arac-cubugu {
   background-color: var(--yuzey);
   border-bottom: 1px solid var(--kenarlik);
   padding: 1.15rem 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .arama-alani {
@@ -97,13 +148,21 @@ body {
   border-radius: 10px;
   background-color: var(--arka-plan);
   color: var(--yazi-ana);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.arama-kutusu::placeholder {
+  color: var(--yazi-ikincil);
 }
 
 .arama-kutusu:focus {
   outline: none;
   border-color: var(--vurgu);
-  box-shadow: 0 0 0 3px rgba(29, 78, 137, 0.16);
+  box-shadow: 0 0 0 3px rgba(29, 78, 137, 0.18);
+}
+
+body.koyu-tema .arama-kutusu:focus {
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22);
 }
 
 .hafta-suzgeci {
@@ -135,6 +194,10 @@ body {
   color: #ffffff;
 }
 
+body.koyu-tema .hafta-dugmesi.secili {
+  color: #0b1220;
+}
+
 .ana-icerik {
   flex: 1;
   padding: 1.5rem 0 2.5rem;
@@ -163,9 +226,9 @@ body {
 }
 
 .durum-iletisi.hata {
-  background-color: #fef2f2;
-  border-color: #f5b5b5;
-  color: #991b1b;
+  background-color: var(--hata-arka);
+  border-color: var(--hata-kenar);
+  color: var(--hata-yazi);
 }
 
 .kart-izgarasi {
@@ -183,7 +246,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .kavram-karti:hover {
@@ -242,6 +305,7 @@ body {
   text-align: center;
   font-size: 0.88rem;
   color: var(--yazi-ikincil);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 @media (max-width: 640px) {
@@ -249,12 +313,21 @@ body {
     padding: 1.35rem 0;
   }
 
+  .ust-bilgi-ic {
+    align-items: flex-start;
+  }
+
+  .tema-dugmesi {
+    padding: 0.45rem 0.85rem;
+    font-size: 0.84rem;
+  }
+
   .kart-izgarasi {
     grid-template-columns: 1fr;
   }
 
   .hafta-dugmesi {
-    font-size: 0.82rem;
-    padding: 0.4rem 0.72rem;
+    font-size: 0.8rem;
+    padding: 0.38rem 0.7rem;
   }
 }
